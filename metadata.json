@@ -1,0 +1,7 @@
+{
+  "name": "RxPriceCompare",
+  "description": "A medication price comparison tool that searches across multiple pharmacy providers including CostPlus Drugs, GoodRx, and Amazon Pharmacy to find the lowest prices.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
